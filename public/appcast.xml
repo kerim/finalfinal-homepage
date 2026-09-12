@@ -4,11 +4,11 @@
         <title>FINAL|FINAL</title>
         <item>
             <title>1</title>
-            <pubDate>Sun, 06 Sep 2026 10:12:09 +0530</pubDate>
-            <sparkle:version>0.2.132</sparkle:version>
+            <pubDate>Sat, 12 Sep 2026 09:37:22 +0530</pubDate>
+            <sparkle:version>0.2.133</sparkle:version>
             <sparkle:shortVersionString>1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/kerim/finalfinal/releases/download/v0.2.132/FINAL-FINAL-v0.2.132.zip" length="118691008" type="application/octet-stream" sparkle:edSignature="/jQy2184nmGIY37bVU+2MstuNKG+HEVa2WC2jH5N3ojlmwYOVR20G+k76lHVh3zQEMXNOg8E0b3qC/N0vOAbBg=="/>
+            <enclosure url="https://github.com/kerim/finalfinal/releases/download/v0.2.133/FINAL-FINAL-v0.2.133.zip" length="118974519" type="application/octet-stream" sparkle:edSignature="GGy5c6jGwPlz9umFCQJiUVErq0dCWymWuxf8yGIS07lGrScLpMJvbwJcBDjTzgLVCsxjFx9nvCaH50XZYToBAQ=="/>
         </item>
     </channel>
 </rss>
