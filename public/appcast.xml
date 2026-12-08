@@ -4,11 +4,18 @@
         <title>FINAL|FINAL</title>
         <item>
             <title>1</title>
-            <pubDate>Mon, 30 Nov 2026 17:51:55 +0530</pubDate>
-            <sparkle:version>0.2.140</sparkle:version>
+            <pubDate>Tue, 08 Dec 2026 18:24:23 +0530</pubDate>
+            <sparkle:version>0.2.141</sparkle:version>
             <sparkle:shortVersionString>1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/kerim/finalfinal/releases/download/v0.2.140/FINAL-FINAL-v0.2.140.zip" length="123333142" type="application/octet-stream" sparkle:edSignature="WEaYJVYx5LfxzgW8PRjD9Jn9HkDiO4tK4dFRwdxE1nUUHybdxON9w4tIUqPziO3fb3FrnhBrctbRoh/aqDUDDg=="/>
+            <description sparkle:format="markdown"><![CDATA[
+### A note about what's next
+
+This update changes nothing in the app. It is here to tell you about my plans.
+
+FINAL|FINAL is a bit of a Frankenstein's monster under the hood: two different web editors hacked together inside a native macOS shell. I've been testing the open-source Swift Markdown Engine (SME), from the makers of the Nodes app, and it works: I've decided to rebuild the app from the ground up around it. Development of the current version is on hold for a while. I just fixed a number of bugs and I'm still using it for my own writing, but I won't be adding new features for now. The new version should go fairly quickly, but it will still take a few months, and like FINAL|FINAL and SME it will be open source. [Read the full note.](https://github.com/kerim/finalfinal#the-future-of-finalfinal)
+]]></description>
+            <enclosure url="https://github.com/kerim/finalfinal/releases/download/v0.2.141/FINAL-FINAL-v0.2.141.zip" length="123333177" type="application/octet-stream" sparkle:edSignature="OY6O2c8emwJPAi9AYUN14zCxmHzaa/aReU4mHTLa4oAVQgtg5KhagFcKfN645yYv10u5Yhmy7+cE0RMx4yj1BA=="/>
         </item>
     </channel>
 </rss>
